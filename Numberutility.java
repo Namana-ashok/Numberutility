@@ -156,7 +156,7 @@ public class Numberutility {
 
         do {
 
-            
+            System.out.println("\n========================================");
             System.out.println("       NUMBER UTILITY MENU");
             System.out.println("================================");
 
